@@ -9,8 +9,8 @@ Live demo: [https://telecomchurn-dashboard.streamlit.app/]
 Keeping an existing customer usually costs less than acquiring a new one. This project flags customers at risk of churning so that retention efforts can be targeted at them.
 
 ## Dataset
-Source: [https://www.kaggle.com/datasets/blastchar/telco-customer-churn]
-Target: Churn (Yes / No)
+- Source: [https://www.kaggle.com/datasets/blastchar/telco-customer-churn]
+- Target: Churn (Yes / No)
 
 ## Workflow
 - Data cleaning: handled missing values, duplicates and incorrect data types.
