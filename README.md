@@ -13,8 +13,8 @@ Source: [https://www.kaggle.com/datasets/blastchar/telco-customer-churn]
 Target: Churn (Yes / No)
 
 ## Workflow
-Data cleaning: handled missing values, duplicates and incorrect data types.
-Preprocessing: encoded categorical features, scaled numerical features and split the data into training and test sets.
-Modeling: trained and compared several classification models.
-Model selection: chose the best model based on [main metric].
-Deployment: built a dashboard and prediction interface.
+- Data cleaning: handled missing values, duplicates and incorrect data types.
+- Preprocessing: encoded categorical features, scaled numerical features and split the data into training and test sets.
+- Modeling: trained and compared several classification models.
+- Model selection: chose the best model.
+- Deployment: built a dashboard and prediction interface.
